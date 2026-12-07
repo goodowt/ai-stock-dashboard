@@ -25,30 +25,6 @@
       "alerted_10d": false
     },
     {
-      "name": "미래에셋벤처투자",
-      "code": "100790",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-11-26",
-      "trigger_close": 19340.0,
-      "trigger_change_pct": 25.259067357512954,
-      "trigger_turnover": 218156689180.0,
-      "prior_3m_high": 18250.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
-      "name": "KH바텍",
-      "code": "060720",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-11-30",
-      "trigger_close": 16280.0,
-      "trigger_change_pct": 17.63005780346821,
-      "trigger_turnover": 146868652480.0,
-      "prior_3m_high": 13840.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
       "name": "엑스게이트",
       "code": "356680",
       "market": "KOSDAQ",
