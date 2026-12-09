@@ -1,113 +1,113 @@
 {
-  "generated_at": "2026-12-03T18:32:58.025260+09:00",
+  "generated_at": "2026-12-10T07:58:25.925575+09:00",
   "sectors": {
     "IT 서비스": {
-      "per": 12.19,
-      "per_count": 139,
-      "pbr": 0.92,
-      "pbr_count": 236
+      "per": 11.86,
+      "per_count": 128,
+      "pbr": 0.94,
+      "pbr_count": 209
     },
     "건설": {
-      "per": 7.16,
-      "per_count": 40,
-      "pbr": 0.56,
-      "pbr_count": 51
+      "per": 7.24,
+      "per_count": 36,
+      "pbr": 0.51,
+      "pbr_count": 47
     },
     "금속": {
-      "per": 13.22,
-      "per_count": 69,
-      "pbr": 0.46,
-      "pbr_count": 120
+      "per": 14.34,
+      "per_count": 66,
+      "pbr": 0.45,
+      "pbr_count": 111
     },
     "금융": {
-      "per": 10.64,
-      "per_count": 106,
-      "pbr": 0.78,
-      "pbr_count": 136
+      "per": 8.76,
+      "per_count": 88,
+      "pbr": 0.58,
+      "pbr_count": 105
     },
     "기계·장비": {
-      "per": 15.64,
-      "per_count": 118,
-      "pbr": 1.13,
-      "pbr_count": 205
+      "per": 15.0,
+      "per_count": 106,
+      "pbr": 1.02,
+      "pbr_count": 186
     },
     "기타제조": {
-      "per": 7.14,
+      "per": 6.7,
       "per_count": 4,
-      "pbr": 0.64,
-      "pbr_count": 12
+      "pbr": 0.67,
+      "pbr_count": 11
     },
     "리츠": {
-      "per": 26.87,
-      "per_count": 11,
-      "pbr": 0.56,
-      "pbr_count": 17
+      "per": 6.59,
+      "per_count": 1,
+      "pbr": 0.38,
+      "pbr_count": 1
     },
     "보험": {
-      "per": 6.81,
+      "per": 7.38,
       "per_count": 10,
-      "pbr": 0.56,
+      "pbr": 0.61,
       "pbr_count": 10
     },
     "부동산": {
-      "per": 9.06,
+      "per": 8.04,
       "per_count": 2,
       "pbr": 0.66,
       "pbr_count": 3
     },
     "비금속": {
-      "per": 15.33,
+      "per": 15.8,
       "per_count": 18,
       "pbr": 0.4,
-      "pbr_count": 34
+      "pbr_count": 33
     },
     "섬유·의류": {
-      "per": 6.72,
-      "per_count": 28,
-      "pbr": 0.36,
-      "pbr_count": 47
+      "per": 7.24,
+      "per_count": 25,
+      "pbr": 0.35,
+      "pbr_count": 43
     },
     "오락·문화": {
-      "per": 11.16,
+      "per": 10.47,
       "per_count": 31,
-      "pbr": 0.52,
-      "pbr_count": 65
+      "pbr": 0.51,
+      "pbr_count": 62
     },
     "외국증권": {
-      "per": 16.0,
-      "per_count": 10,
-      "pbr": 0.28,
-      "pbr_count": 12
+      "per": 15.45,
+      "per_count": 6,
+      "pbr": 0.26,
+      "pbr_count": 7
     },
     "운송·창고": {
-      "per": 6.62,
-      "per_count": 20,
-      "pbr": 0.49,
-      "pbr_count": 28
+      "per": 6.94,
+      "per_count": 18,
+      "pbr": 0.55,
+      "pbr_count": 27
     },
     "운송장비·부품": {
-      "per": 6.54,
-      "per_count": 95,
-      "pbr": 0.47,
-      "pbr_count": 129
+      "per": 6.77,
+      "per_count": 93,
+      "pbr": 0.48,
+      "pbr_count": 126
     },
     "유통": {
-      "per": 12.05,
-      "per_count": 92,
+      "per": 11.31,
+      "per_count": 87,
       "pbr": 0.53,
-      "pbr_count": 153
+      "pbr_count": 148
     },
     "음식료·담배": {
-      "per": 8.87,
-      "per_count": 57,
-      "pbr": 0.49,
-      "pbr_count": 84
+      "per": 8.31,
+      "per_count": 59,
+      "pbr": 0.46,
+      "pbr_count": 83
     },
     "의료·정밀기기": {
-      "per": 19.44,
-      "per_count": 57,
-      "pbr": 1.02,
-      "pbr_count": 100
+      "per": 18.25,
+      "per_count": 53,
+      "pbr": 0.98,
+      "pbr_count": 91
     },
     "인프라투용": {
       "per": null,
@@ -116,64 +116,64 @@
       "pbr_count": 0
     },
     "일반서비스": {
-      "per": 11.79,
-      "per_count": 86,
-      "pbr": 1.13,
-      "pbr_count": 160
+      "per": 12.39,
+      "per_count": 82,
+      "pbr": 1.1,
+      "pbr_count": 149
     },
     "전기·가스": {
-      "per": 5.04,
+      "per": 5.89,
       "per_count": 9,
-      "pbr": 0.31,
+      "pbr": 0.34,
       "pbr_count": 10
     },
     "전기·전자": {
-      "per": 16.52,
-      "per_count": 207,
-      "pbr": 1.12,
-      "pbr_count": 358
+      "per": 15.34,
+      "per_count": 199,
+      "pbr": 1.09,
+      "pbr_count": 335
     },
     "제약": {
-      "per": 15.5,
-      "per_count": 86,
-      "pbr": 1.04,
-      "pbr_count": 160
+      "per": 14.88,
+      "per_count": 87,
+      "pbr": 1.07,
+      "pbr_count": 161
     },
     "제조": {
-      "per": 7.72,
+      "per": 7.71,
       "per_count": 3,
       "pbr": 0.32,
       "pbr_count": 8
     },
     "종이·목재": {
-      "per": 13.93,
-      "per_count": 11,
-      "pbr": 0.28,
-      "pbr_count": 27
+      "per": 15.64,
+      "per_count": 10,
+      "pbr": 0.29,
+      "pbr_count": 26
     },
     "증권": {
-      "per": 8.66,
+      "per": 8.33,
       "per_count": 17,
-      "pbr": 0.44,
+      "pbr": 0.45,
       "pbr_count": 18
     },
     "출판·매체복제": {
-      "per": 9.26,
+      "per": 9.15,
       "per_count": 1,
-      "pbr": 0.58,
+      "pbr": 0.61,
       "pbr_count": 2
     },
     "통신": {
-      "per": 12.06,
+      "per": 12.25,
       "per_count": 11,
-      "pbr": 0.83,
+      "pbr": 0.84,
       "pbr_count": 13
     },
     "화학": {
-      "per": 12.3,
-      "per_count": 152,
-      "pbr": 0.61,
-      "pbr_count": 214
+      "per": 12.18,
+      "per_count": 147,
+      "pbr": 0.59,
+      "pbr_count": 203
     }
   }
 }
