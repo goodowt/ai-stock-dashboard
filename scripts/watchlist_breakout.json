@@ -37,18 +37,6 @@
       "alerted_10d": false
     },
     {
-      "name": "아이씨티케이",
-      "code": "456010",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-12-03",
-      "trigger_close": 35550.0,
-      "trigger_change_pct": 28.339350180505413,
-      "trigger_turnover": 268476835050.0,
-      "prior_3m_high": 28500.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
       "name": "드림시큐리티",
       "code": "203650",
       "market": "KOSDAQ",
@@ -93,7 +81,7 @@
       "trigger_change_pct": 29.938271604938272,
       "trigger_turnover": 103142179300.0,
       "prior_3m_high": 6480.0,
-      "alerted_5d": false,
+      "alerted_5d": true,
       "alerted_10d": false
     },
     {
@@ -105,7 +93,7 @@
       "trigger_change_pct": 17.269906928645295,
       "trigger_turnover": 127075450320.0,
       "prior_3m_high": 5630.0,
-      "alerted_5d": false,
+      "alerted_5d": true,
       "alerted_10d": false
     },
     {
@@ -129,7 +117,7 @@
       "trigger_change_pct": 26.40901771336554,
       "trigger_turnover": 207892900200.0,
       "prior_3m_high": 6210.0,
-      "alerted_5d": false,
+      "alerted_5d": true,
       "alerted_10d": false
     },
     {
