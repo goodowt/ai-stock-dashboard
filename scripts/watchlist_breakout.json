@@ -37,30 +37,6 @@
       "alerted_10d": false
     },
     {
-      "name": "드림시큐리티",
-      "code": "203650",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-12-03",
-      "trigger_close": 3530.0,
-      "trigger_change_pct": 27.436823104693143,
-      "trigger_turnover": 190912591110.0,
-      "prior_3m_high": 3095.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
-      "name": "아톤",
-      "code": "158430",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-12-03",
-      "trigger_close": 7050.0,
-      "trigger_change_pct": 23.036649214659686,
-      "trigger_turnover": 106761597450.0,
-      "prior_3m_high": 6990.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
       "name": "LG씨엔에스",
       "code": "064400",
       "market": "KOSPI",
@@ -109,30 +85,6 @@
       "alerted_10d": false
     },
     {
-      "name": "에스피소프트",
-      "code": "443670",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-12-07",
-      "trigger_close": 7850.0,
-      "trigger_change_pct": 26.40901771336554,
-      "trigger_turnover": 207892900200.0,
-      "prior_3m_high": 6210.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
-      "name": "케이씨에스",
-      "code": "115500",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-12-07",
-      "trigger_close": 16460.0,
-      "trigger_change_pct": 19.1027496382055,
-      "trigger_turnover": 117073116180.0,
-      "prior_3m_high": 13880.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
       "name": "이랜시스",
       "code": "264850",
       "market": "KOSDAQ",
@@ -141,7 +93,7 @@
       "trigger_change_pct": 26.807760141093475,
       "trigger_turnover": 135825074890.0,
       "prior_3m_high": 6030.0,
-      "alerted_5d": false,
+      "alerted_5d": true,
       "alerted_10d": false
     },
     {
