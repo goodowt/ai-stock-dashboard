@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "name": "지니언스",
-      "code": "263860",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-11-12",
-      "trigger_close": 33300.0,
-      "trigger_change_pct": 28.57142857142857,
-      "trigger_turnover": 275424732900.0,
-      "prior_3m_high": 29300.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
       "name": "안랩",
       "code": "053800",
       "market": "KOSDAQ",
@@ -25,18 +13,6 @@
       "alerted_10d": false
     },
     {
-      "name": "엑스게이트",
-      "code": "356680",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-12-03",
-      "trigger_close": 25850.0,
-      "trigger_change_pct": 29.899497487437188,
-      "trigger_turnover": 374004469300.0,
-      "prior_3m_high": 20500.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
       "name": "LG씨엔에스",
       "code": "064400",
       "market": "KOSPI",
@@ -45,30 +21,6 @@
       "trigger_change_pct": 22.045152722443557,
       "trigger_turnover": 428206763400.0,
       "prior_3m_high": 80100.0,
-      "alerted_5d": false,
-      "alerted_10d": false
-    },
-    {
-      "name": "한국정보인증",
-      "code": "053300",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-12-04",
-      "trigger_close": 8420.0,
-      "trigger_change_pct": 29.938271604938272,
-      "trigger_turnover": 103142179300.0,
-      "prior_3m_high": 6480.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
-      "name": "한컴위드",
-      "code": "054920",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-12-04",
-      "trigger_close": 5670.0,
-      "trigger_change_pct": 17.269906928645295,
-      "trigger_turnover": 127075450320.0,
-      "prior_3m_high": 5630.0,
       "alerted_5d": true,
       "alerted_10d": false
     },
