@@ -33,7 +33,7 @@
       "trigger_change_pct": 27.972972972972972,
       "trigger_turnover": 120821115205.0,
       "prior_3m_high": 3700.0,
-      "alerted_5d": false,
+      "alerted_5d": true,
       "alerted_10d": false
     },
     {
@@ -57,7 +57,7 @@
       "trigger_change_pct": 17.1939477303989,
       "trigger_turnover": 168779500260.0,
       "prior_3m_high": 4050.0,
-      "alerted_5d": false,
+      "alerted_5d": true,
       "alerted_10d": false
     },
     {
