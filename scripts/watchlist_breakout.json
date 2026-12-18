@@ -37,18 +37,6 @@
       "alerted_10d": false
     },
     {
-      "name": "이랜시스",
-      "code": "264850",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-12-09",
-      "trigger_close": 7190.0,
-      "trigger_change_pct": 26.807760141093475,
-      "trigger_turnover": 135825074890.0,
-      "prior_3m_high": 6030.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
       "name": "화신정공",
       "code": "126640",
       "market": "KOSDAQ",
