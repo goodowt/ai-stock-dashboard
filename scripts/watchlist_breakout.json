@@ -25,18 +25,6 @@
       "alerted_10d": false
     },
     {
-      "name": "한국전자인증",
-      "code": "041460",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-12-07",
-      "trigger_close": 4735.0,
-      "trigger_change_pct": 27.972972972972972,
-      "trigger_turnover": 120821115205.0,
-      "prior_3m_high": 3700.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
       "name": "화신정공",
       "code": "126640",
       "market": "KOSDAQ",
