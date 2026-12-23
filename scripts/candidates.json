@@ -1,1903 +1,1903 @@
 {
-  "generated_at": "2026-12-22T02:43:12.013207+09:00",
+  "generated_at": "2026-12-24T00:51:16.931471+09:00",
   "market_cap_threshold": 1200000000000,
   "candidates": [
     {
       "name": "케이뱅크",
       "code": "279570",
       "market": "KOSPI",
-      "ma20": 5073.5,
-      "env_lower": 4058.8
+      "ma20": 5029.75,
+      "env_lower": 4023.8
     },
     {
       "name": "에임드바이오",
       "code": "0009K0",
       "market": "KOSDAQ",
-      "ma20": 17614.5,
-      "env_lower": 14091.6
+      "ma20": 17932.5,
+      "env_lower": 14346.0
     },
     {
       "name": "삼성에피스홀딩스",
       "code": "0126Z0",
       "market": "KOSPI",
-      "ma20": 368325.0,
-      "env_lower": 294660.0
+      "ma20": 374525.0,
+      "env_lower": 299620.0
     },
     {
       "name": "대한조선",
       "code": "439260",
       "market": "KOSPI",
-      "ma20": 38877.5,
-      "env_lower": 31102.0
+      "ma20": 39227.5,
+      "env_lower": 31382.0
     },
     {
       "name": "달바글로벌",
       "code": "483650",
       "market": "KOSPI",
-      "ma20": 138445.0,
-      "env_lower": 110756.0
+      "ma20": 139115.0,
+      "env_lower": 111292.0
     },
     {
       "name": "서울보증보험",
       "code": "031210",
       "market": "KOSPI",
-      "ma20": 37325.0,
-      "env_lower": 29860.0
+      "ma20": 37377.5,
+      "env_lower": 29902.0
     },
     {
       "name": "LG씨엔에스",
       "code": "064400",
       "market": "KOSPI",
-      "ma20": 85050.0,
-      "env_lower": 68040.0
+      "ma20": 88165.0,
+      "env_lower": 70532.0
     },
     {
       "name": "KB발해인프라",
       "code": "415640",
       "market": "KOSPI",
-      "ma20": 10051.5,
-      "env_lower": 8041.2
+      "ma20": 10088.5,
+      "env_lower": 8070.8
     },
     {
       "name": "한화비전",
       "code": "489790",
       "market": "KOSPI",
-      "ma20": 41340.0,
-      "env_lower": 33072.0
+      "ma20": 42525.0,
+      "env_lower": 34020.0
     },
     {
       "name": "산일전기",
       "code": "062040",
       "market": "KOSPI",
-      "ma20": 127640.0,
-      "env_lower": 102112.0
+      "ma20": 131375.0,
+      "env_lower": 105100.0
     },
     {
       "name": "시프트업",
       "code": "462870",
       "market": "KOSPI",
-      "ma20": 27897.5,
-      "env_lower": 22318.0
+      "ma20": 28072.5,
+      "env_lower": 22458.0
     },
     {
       "name": "HD현대마린솔루션",
       "code": "443060",
       "market": "KOSPI",
-      "ma20": 193915.0,
-      "env_lower": 155132.0
+      "ma20": 195360.0,
+      "env_lower": 156288.0
     },
     {
       "name": "디앤디파마텍",
       "code": "347850",
       "market": "KOSDAQ",
-      "ma20": 37995.0,
-      "env_lower": 30396.0
+      "ma20": 38627.5,
+      "env_lower": 30902.0
     },
     {
       "name": "삼현",
       "code": "437730",
       "market": "KOSDAQ",
-      "ma20": 71220.0,
-      "env_lower": 56976.0
+      "ma20": 72700.0,
+      "env_lower": 58160.0
     },
     {
       "name": "에이피알",
       "code": "278470",
       "market": "KOSPI",
-      "ma20": 299450.0,
-      "env_lower": 239560.0
+      "ma20": 300625.0,
+      "env_lower": 240500.0
     },
     {
       "name": "엘앤에프",
       "code": "066970",
       "market": "KOSPI",
-      "ma20": 73300.0,
-      "env_lower": 58640.0
+      "ma20": 73190.0,
+      "env_lower": 58552.0
     },
     {
       "name": "포스코DX",
       "code": "022100",
       "market": "KOSPI",
-      "ma20": 23610.0,
-      "env_lower": 18888.0
+      "ma20": 23827.5,
+      "env_lower": 19062.0
     },
     {
       "name": "에코프로머티",
       "code": "450080",
       "market": "KOSPI",
-      "ma20": 29740.0,
-      "env_lower": 23792.0
+      "ma20": 30105.0,
+      "env_lower": 24084.0
     },
     {
       "name": "두산로보틱스",
       "code": "454910",
       "market": "KOSPI",
-      "ma20": 56540.0,
-      "env_lower": 45232.0
+      "ma20": 57105.0,
+      "env_lower": 45684.0
     },
     {
       "name": "파두",
       "code": "440110",
       "market": "KOSDAQ",
-      "ma20": 31605.0,
-      "env_lower": 25284.0
+      "ma20": 32210.0,
+      "env_lower": 25768.0
     },
     {
       "name": "이수스페셜티케미컬",
       "code": "457190",
       "market": "KOSPI",
-      "ma20": 84730.0,
-      "env_lower": 67784.0
+      "ma20": 85630.0,
+      "env_lower": 68504.0
     },
     {
       "name": "루닛",
       "code": "328130",
       "market": "KOSDAQ",
-      "ma20": 17237.0,
-      "env_lower": 13789.6
+      "ma20": 17362.0,
+      "env_lower": 13889.6
     },
     {
       "name": "HPSP",
       "code": "403870",
       "market": "KOSDAQ",
-      "ma20": 41570.0,
-      "env_lower": 33256.0
+      "ma20": 41815.0,
+      "env_lower": 33452.0
     },
     {
       "name": "보로노이",
       "code": "310210",
       "market": "KOSDAQ",
-      "ma20": 165305.0,
-      "env_lower": 132244.0
+      "ma20": 175600.0,
+      "env_lower": 140480.0
     },
     {
       "name": "LG에너지솔루션",
       "code": "373220",
       "market": "KOSPI",
-      "ma20": 329525.0,
-      "env_lower": 263620.0
+      "ma20": 333325.0,
+      "env_lower": 266660.0
     },
     {
       "name": "SK스퀘어",
       "code": "402340",
       "market": "KOSPI",
-      "ma20": 733900.0,
-      "env_lower": 587120.0
+      "ma20": 735850.0,
+      "env_lower": 588680.0
     },
     {
       "name": "카카오페이",
       "code": "377300",
       "market": "KOSPI",
-      "ma20": 34770.0,
-      "env_lower": 27816.0
+      "ma20": 34607.5,
+      "env_lower": 27686.0
     },
     {
       "name": "실리콘투",
       "code": "257720",
       "market": "KOSDAQ",
-      "ma20": 29870.0,
-      "env_lower": 23896.0
+      "ma20": 29987.5,
+      "env_lower": 23990.0
     },
     {
       "name": "HD현대중공업",
       "code": "329180",
       "market": "KOSPI",
-      "ma20": 259850.0,
-      "env_lower": 207880.0
+      "ma20": 263275.0,
+      "env_lower": 210620.0
     },
     {
       "name": "SK리츠",
       "code": "395400",
       "market": "KOSPI",
-      "ma20": 4963.5,
-      "env_lower": 3970.8
+      "ma20": 5000.0,
+      "env_lower": 4000.0
     },
     {
       "name": "롯데렌탈",
       "code": "089860",
       "market": "KOSPI",
-      "ma20": 58355.0,
-      "env_lower": 46684.0
+      "ma20": 58330.0,
+      "env_lower": 46664.0
     },
     {
       "name": "크래프톤",
       "code": "259960",
       "market": "KOSPI",
-      "ma20": 201345.0,
-      "env_lower": 161076.0
+      "ma20": 201000.0,
+      "env_lower": 160800.0
+    },
+    {
+      "name": "HK이노엔",
+      "code": "195940",
+      "market": "KOSDAQ",
+      "ma20": 41400.0,
+      "env_lower": 33120.0
     },
     {
       "name": "카카오뱅크",
       "code": "323410",
       "market": "KOSPI",
-      "ma20": 22182.5,
-      "env_lower": 17746.0
+      "ma20": 22192.5,
+      "env_lower": 17754.0
     },
     {
       "name": "F&F",
       "code": "383220",
       "market": "KOSPI",
-      "ma20": 61165.0,
-      "env_lower": 48932.0
+      "ma20": 61300.0,
+      "env_lower": 49040.0
     },
     {
       "name": "스피어",
       "code": "347700",
       "market": "KOSDAQ",
-      "ma20": 24251.5,
-      "env_lower": 19401.2
+      "ma20": 25095.0,
+      "env_lower": 20076.0
     },
     {
       "name": "SK바이오사이언스",
       "code": "302440",
       "market": "KOSPI",
-      "ma20": 38587.5,
-      "env_lower": 30870.0
+      "ma20": 38457.5,
+      "env_lower": 30766.0
     },
     {
       "name": "레인보우로보틱스",
       "code": "277810",
       "market": "KOSDAQ",
-      "ma20": 539675.0,
-      "env_lower": 431740.0
+      "ma20": 545200.0,
+      "env_lower": 436160.0
     },
     {
       "name": "DL이앤씨",
       "code": "375500",
       "market": "KOSPI",
-      "ma20": 47185.0,
-      "env_lower": 37748.0
+      "ma20": 47765.0,
+      "env_lower": 38212.0
     },
     {
       "name": "하이브",
       "code": "352820",
       "market": "KOSPI",
-      "ma20": 179280.0,
-      "env_lower": 143424.0
+      "ma20": 179480.0,
+      "env_lower": 143584.0
     },
     {
       "name": "카카오게임즈",
       "code": "293490",
       "market": "KOSDAQ",
-      "ma20": 12409.5,
-      "env_lower": 9927.6
+      "ma20": 12307.5,
+      "env_lower": 9846.0
     },
     {
       "name": "솔브레인",
       "code": "357780",
       "market": "KOSDAQ",
-      "ma20": 249325.0,
-      "env_lower": 199460.0
+      "ma20": 247675.0,
+      "env_lower": 198140.0
     },
     {
       "name": "에스케이바이오팜",
       "code": "326030",
       "market": "KOSPI",
-      "ma20": 89740.0,
-      "env_lower": 71792.0
+      "ma20": 89790.0,
+      "env_lower": 71832.0
     },
     {
       "name": "대덕전자",
       "code": "353200",
       "market": "KOSPI",
-      "ma20": 82130.0,
-      "env_lower": 65704.0
+      "ma20": 82790.0,
+      "env_lower": 66232.0
     },
     {
       "name": "제이앤티씨",
       "code": "204270",
       "market": "KOSDAQ",
-      "ma20": 17890.0,
-      "env_lower": 14312.0
+      "ma20": 18760.0,
+      "env_lower": 15008.0
     },
     {
       "name": "한화시스템",
       "code": "272210",
       "market": "KOSPI",
-      "ma20": 62425.0,
-      "env_lower": 49940.0
+      "ma20": 64797.5,
+      "env_lower": 51838.0
     },
     {
       "name": "두산퓨얼셀",
       "code": "336260",
       "market": "KOSPI",
-      "ma20": 28160.0,
-      "env_lower": 22528.0
+      "ma20": 28642.5,
+      "env_lower": 22914.0
     },
     {
       "name": "태성",
       "code": "323280",
       "market": "KOSDAQ",
-      "ma20": 49795.0,
-      "env_lower": 39836.0
+      "ma20": 50200.0,
+      "env_lower": 40160.0
     },
     {
       "name": "포스코퓨처엠",
       "code": "003670",
       "market": "KOSPI",
-      "ma20": 180310.0,
-      "env_lower": 144248.0
+      "ma20": 180920.0,
+      "env_lower": 144736.0
     },
     {
       "name": "피에스케이",
       "code": "319660",
       "market": "KOSDAQ",
-      "ma20": 84915.0,
-      "env_lower": 67932.0
+      "ma20": 85635.0,
+      "env_lower": 68508.0
     },
     {
       "name": "현대무벡스",
       "code": "319400",
       "market": "KOSDAQ",
-      "ma20": 18759.5,
-      "env_lower": 15007.6
+      "ma20": 18936.0,
+      "env_lower": 15148.8
     },
     {
       "name": "현대오토에버",
       "code": "307950",
       "market": "KOSPI",
-      "ma20": 402475.0,
-      "env_lower": 321980.0
+      "ma20": 412000.0,
+      "env_lower": 329600.0
     },
     {
       "name": "더블유게임즈",
       "code": "192080",
       "market": "KOSPI",
-      "ma20": 58300.0,
-      "env_lower": 46640.0
+      "ma20": 58905.0,
+      "env_lower": 47124.0
     },
     {
       "name": "에코프로비엠",
       "code": "247540",
       "market": "KOSDAQ",
-      "ma20": 93735.0,
-      "env_lower": 74988.0
+      "ma20": 94705.0,
+      "env_lower": 75764.0
     },
     {
       "name": "우리금융지주",
       "code": "316140",
       "market": "KOSPI",
-      "ma20": 30970.0,
-      "env_lower": 24776.0
+      "ma20": 30802.5,
+      "env_lower": 24642.0
     },
     {
       "name": "에이비엘바이오",
       "code": "298380",
       "market": "KOSDAQ",
-      "ma20": 46582.5,
-      "env_lower": 37266.0
+      "ma20": 48280.0,
+      "env_lower": 38624.0
     },
     {
       "name": "로보티즈",
       "code": "108490",
       "market": "KOSDAQ",
-      "ma20": 284900.0,
-      "env_lower": 227920.0
+      "ma20": 281900.0,
+      "env_lower": 225520.0
     },
     {
       "name": "올릭스",
       "code": "226950",
       "market": "KOSDAQ",
-      "ma20": 106290.0,
-      "env_lower": 85032.0
+      "ma20": 109215.0,
+      "env_lower": 87372.0
     },
     {
       "name": "효성중공업",
       "code": "298040",
       "market": "KOSPI",
-      "ma20": 2048200.0,
-      "env_lower": 1638560.0
+      "ma20": 2100650.0,
+      "env_lower": 1680520.0
+    },
+    {
+      "name": "효성티앤씨",
+      "code": "298020",
+      "market": "KOSPI",
+      "ma20": 267825.0,
+      "env_lower": 214260.0
     },
     {
       "name": "IPARK현대산업개발",
       "code": "294870",
       "market": "KOSPI",
-      "ma20": 24655.0,
-      "env_lower": 19724.0
+      "ma20": 24967.5,
+      "env_lower": 19974.0
     },
     {
       "name": "셀트리온",
       "code": "068270",
       "market": "KOSPI",
-      "ma20": 217475.0,
-      "env_lower": 173980.0
+      "ma20": 217600.0,
+      "env_lower": 174080.0
     },
     {
       "name": "BGF리테일",
       "code": "282330",
       "market": "KOSPI",
-      "ma20": 135130.0,
-      "env_lower": 108104.0
+      "ma20": 135270.0,
+      "env_lower": 108216.0
     },
     {
       "name": "케이씨텍",
       "code": "281820",
       "market": "KOSPI",
-      "ma20": 98165.0,
-      "env_lower": 78532.0
+      "ma20": 100995.0,
+      "env_lower": 80796.0
     },
     {
       "name": "롯데웰푸드",
       "code": "280360",
       "market": "KOSPI",
-      "ma20": 137850.0,
-      "env_lower": 110280.0
+      "ma20": 139260.0,
+      "env_lower": 111408.0
     },
     {
       "name": "펄어비스",
       "code": "263750",
       "market": "KOSDAQ",
-      "ma20": 31357.5,
-      "env_lower": 25086.0
+      "ma20": 31422.5,
+      "env_lower": 25138.0
     },
     {
       "name": "카카오",
       "code": "035720",
       "market": "KOSPI",
-      "ma20": 30782.5,
-      "env_lower": 24626.0
+      "ma20": 30762.5,
+      "env_lower": 24610.0
     },
     {
       "name": "오리온",
       "code": "271560",
       "market": "KOSPI",
-      "ma20": 116285.0,
-      "env_lower": 93028.0
+      "ma20": 116115.0,
+      "env_lower": 92892.0
     },
     {
       "name": "하림지주",
       "code": "003380",
       "market": "KOSDAQ",
-      "ma20": 11789.0,
-      "env_lower": 9431.2
+      "ma20": 11987.0,
+      "env_lower": 9589.6
     },
     {
       "name": "넷마블",
       "code": "251270",
       "market": "KOSPI",
-      "ma20": 31487.5,
-      "env_lower": 25190.0
+      "ma20": 31480.0,
+      "env_lower": 25184.0
     },
     {
       "name": "HD건설기계",
       "code": "267270",
       "market": "KOSPI",
-      "ma20": 83220.0,
-      "env_lower": 66576.0
+      "ma20": 84395.0,
+      "env_lower": 67516.0
     },
     {
       "name": "HD현대",
       "code": "267250",
       "market": "KOSPI",
-      "ma20": 138945.0,
-      "env_lower": 111156.0
+      "ma20": 142650.0,
+      "env_lower": 114120.0
     },
     {
       "name": "HD현대일렉트릭",
       "code": "267260",
       "market": "KOSPI",
-      "ma20": 500300.0,
-      "env_lower": 400240.0
+      "ma20": 516550.0,
+      "env_lower": 413240.0
     },
     {
       "name": "서진시스템",
       "code": "178320",
       "market": "KOSDAQ",
-      "ma20": 30817.5,
-      "env_lower": 24654.0
+      "ma20": 30562.5,
+      "env_lower": 24450.0
     },
     {
       "name": "두산밥캣",
       "code": "241560",
       "market": "KOSPI",
-      "ma20": 48085.0,
-      "env_lower": 38468.0
+      "ma20": 47955.0,
+      "env_lower": 38364.0
     },
     {
       "name": "삼성바이오로직스",
       "code": "207940",
       "market": "KOSPI",
-      "ma20": 1372250.0,
-      "env_lower": 1097800.0
+      "ma20": 1381400.0,
+      "env_lower": 1105120.0
     },
     {
       "name": "코스메카코리아",
       "code": "241710",
       "market": "KOSDAQ",
-      "ma20": 119590.0,
-      "env_lower": 95672.0
+      "ma20": 118740.0,
+      "env_lower": 94992.0
     },
     {
       "name": "LS에코에너지",
       "code": "229640",
       "market": "KOSPI",
-      "ma20": 39425.0,
-      "env_lower": 31540.0
+      "ma20": 40450.0,
+      "env_lower": 32360.0
     },
     {
       "name": "동서",
       "code": "026960",
       "market": "KOSPI",
-      "ma20": 25792.5,
-      "env_lower": 20634.0
+      "ma20": 25645.0,
+      "env_lower": 20516.0
     },
     {
       "name": "에스티팜",
       "code": "237690",
       "market": "KOSDAQ",
-      "ma20": 82225.0,
-      "env_lower": 65780.0
+      "ma20": 83110.0,
+      "env_lower": 66488.0
     },
     {
       "name": "원익IPS",
       "code": "240810",
       "market": "KOSDAQ",
-      "ma20": 71575.0,
-      "env_lower": 57260.0
+      "ma20": 71930.0,
+      "env_lower": 57544.0
     },
     {
       "name": "와이씨",
       "code": "232140",
       "market": "KOSDAQ",
-      "ma20": 14814.5,
-      "env_lower": 11851.6
+      "ma20": 14891.5,
+      "env_lower": 11913.2
     },
     {
       "name": "휴젤",
       "code": "145020",
       "market": "KOSDAQ",
-      "ma20": 206045.0,
-      "env_lower": 164836.0
-    },
-    {
-      "name": "파크시스템스",
-      "code": "140860",
-      "market": "KOSDAQ",
-      "ma20": 182905.0,
-      "env_lower": 146324.0
+      "ma20": 205445.0,
+      "env_lower": 164356.0
     },
     {
       "name": "케어젠",
       "code": "214370",
       "market": "KOSDAQ",
-      "ma20": 28137.5,
-      "env_lower": 22510.0
+      "ma20": 28335.0,
+      "env_lower": 22668.0
     },
     {
       "name": "LIG디펜스앤에어로스페이스",
       "code": "079550",
       "market": "KOSPI",
-      "ma20": 420475.0,
-      "env_lower": 336380.0
+      "ma20": 426100.0,
+      "env_lower": 340880.0
     },
     {
       "name": "심텍",
       "code": "222800",
       "market": "KOSDAQ",
-      "ma20": 107600.0,
-      "env_lower": 86080.0
+      "ma20": 107405.0,
+      "env_lower": 85924.0
     },
     {
       "name": "파마리서치",
       "code": "214450",
       "market": "KOSDAQ",
-      "ma20": 256375.0,
-      "env_lower": 205100.0
+      "ma20": 252100.0,
+      "env_lower": 201680.0
     },
     {
       "name": "펩트론",
       "code": "087010",
       "market": "KOSDAQ",
-      "ma20": 84445.0,
-      "env_lower": 67556.0
+      "ma20": 86450.0,
+      "env_lower": 69160.0
     },
     {
       "name": "미래에셋생명",
       "code": "085620",
       "market": "KOSPI",
-      "ma20": 20969.0,
-      "env_lower": 16775.2
+      "ma20": 21477.0,
+      "env_lower": 17181.6
     },
     {
       "name": "RFHIC",
       "code": "218410",
       "market": "KOSDAQ",
-      "ma20": 70380.0,
-      "env_lower": 56304.0
+      "ma20": 73165.0,
+      "env_lower": 58532.0
     },
     {
       "name": "클래시스",
       "code": "214150",
       "market": "KOSDAQ",
-      "ma20": 23540.0,
-      "env_lower": 18832.0
+      "ma20": 23957.5,
+      "env_lower": 19166.0
     },
     {
       "name": "삼성물산",
       "code": "028260",
       "market": "KOSPI",
-      "ma20": 286925.0,
-      "env_lower": 229540.0
+      "ma20": 293175.0,
+      "env_lower": 234540.0
     },
     {
       "name": "알테오젠",
       "code": "196170",
       "market": "KOSDAQ",
-      "ma20": 180620.0,
-      "env_lower": 144496.0
+      "ma20": 182205.0,
+      "env_lower": 145764.0
     },
     {
       "name": "씨에스윈드",
       "code": "112610",
       "market": "KOSPI",
-      "ma20": 41875.0,
-      "env_lower": 33500.0
+      "ma20": 42180.0,
+      "env_lower": 33744.0
     },
     {
       "name": "삼성에스디에스",
       "code": "018260",
       "market": "KOSPI",
-      "ma20": 248415.0,
-      "env_lower": 198732.0
+      "ma20": 258730.0,
+      "env_lower": 206984.0
     },
     {
       "name": "HL만도",
       "code": "204320",
       "market": "KOSPI",
-      "ma20": 38410.0,
-      "env_lower": 30728.0
+      "ma20": 39552.5,
+      "env_lower": 31642.0
     },
     {
       "name": "코스맥스",
       "code": "192820",
       "market": "KOSPI",
-      "ma20": 334025.0,
-      "env_lower": 267220.0
+      "ma20": 338050.0,
+      "env_lower": 270440.0
     },
     {
       "name": "현대로템",
       "code": "064350",
       "market": "KOSPI",
-      "ma20": 67290.0,
-      "env_lower": 53832.0
+      "ma20": 68560.0,
+      "env_lower": 54848.0
     },
     {
       "name": "두산테스나",
       "code": "131970",
       "market": "KOSDAQ",
-      "ma20": 67040.0,
-      "env_lower": 53632.0
+      "ma20": 67260.0,
+      "env_lower": 53808.0
     },
     {
       "name": "한진칼",
       "code": "180640",
       "market": "KOSPI",
-      "ma20": 215450.0,
-      "env_lower": 172360.0
+      "ma20": 209050.0,
+      "env_lower": 167240.0
     },
     {
       "name": "NHN",
       "code": "181710",
       "market": "KOSPI",
-      "ma20": 62735.0,
-      "env_lower": 50188.0
+      "ma20": 64625.0,
+      "env_lower": 51700.0
     },
     {
       "name": "JB금융지주",
       "code": "175330",
       "market": "KOSPI",
-      "ma20": 23835.0,
-      "env_lower": 19068.0
+      "ma20": 23702.5,
+      "env_lower": 18962.0
     },
     {
       "name": "리가켐바이오",
       "code": "141080",
       "market": "KOSDAQ",
-      "ma20": 65010.0,
-      "env_lower": 52008.0
+      "ma20": 66275.0,
+      "env_lower": 53020.0
     },
     {
       "name": "한국콜마",
       "code": "161890",
       "market": "KOSPI",
-      "ma20": 134990.0,
-      "env_lower": 107992.0
+      "ma20": 135695.0,
+      "env_lower": 108556.0
     },
     {
       "name": "한국타이어앤테크놀로지",
       "code": "161390",
       "market": "KOSPI",
-      "ma20": 60705.0,
-      "env_lower": 48564.0
+      "ma20": 60975.0,
+      "env_lower": 48780.0
     },
     {
       "name": "메지온",
       "code": "140410",
       "market": "KOSDAQ",
-      "ma20": 64000.0,
-      "env_lower": 51200.0
+      "ma20": 64935.0,
+      "env_lower": 51948.0
     },
     {
       "name": "GS리테일",
       "code": "007070",
       "market": "KOSPI",
-      "ma20": 21270.0,
-      "env_lower": 17016.0
-    },
-    {
-      "name": "테크윙",
-      "code": "089030",
-      "market": "KOSDAQ",
-      "ma20": 33955.0,
-      "env_lower": 27164.0
+      "ma20": 21230.0,
+      "env_lower": 16984.0
     },
     {
       "name": "한국항공우주",
       "code": "047810",
       "market": "KOSPI",
-      "ma20": 103540.0,
-      "env_lower": 82832.0
+      "ma20": 104420.0,
+      "env_lower": 83536.0
     },
     {
       "name": "이마트",
       "code": "139480",
       "market": "KOSPI",
-      "ma20": 68385.0,
-      "env_lower": 54708.0
+      "ma20": 69175.0,
+      "env_lower": 55340.0
     },
     {
       "name": "iM금융지주",
       "code": "139130",
       "market": "KOSPI",
-      "ma20": 15675.5,
-      "env_lower": 12540.4
+      "ma20": 15708.0,
+      "env_lower": 12566.4
     },
     {
       "name": "메리츠금융지주",
       "code": "138040",
       "market": "KOSPI",
-      "ma20": 126825.0,
-      "env_lower": 101460.0
+      "ma20": 127715.0,
+      "env_lower": 102172.0
     },
     {
       "name": "BNK금융지주",
       "code": "138930",
       "market": "KOSPI",
-      "ma20": 13073.0,
-      "env_lower": 10458.4
+      "ma20": 13152.5,
+      "env_lower": 10522.0
     },
     {
       "name": "롯데에너지머티리얼즈",
       "code": "020150",
       "market": "KOSPI",
-      "ma20": 45235.0,
-      "env_lower": 36188.0
+      "ma20": 45547.5,
+      "env_lower": 36438.0
     },
     {
       "name": "현대위아",
       "code": "011210",
       "market": "KOSPI",
-      "ma20": 50900.0,
-      "env_lower": 40720.0
+      "ma20": 51300.0,
+      "env_lower": 41040.0
     },
     {
       "name": "티에스이",
       "code": "131290",
       "market": "KOSDAQ",
-      "ma20": 172285.0,
-      "env_lower": 137828.0
+      "ma20": 172625.0,
+      "env_lower": 138100.0
     },
     {
       "name": "한화엔진",
       "code": "082740",
       "market": "KOSPI",
-      "ma20": 26802.5,
-      "env_lower": 21442.0
+      "ma20": 27620.0,
+      "env_lower": 22096.0
     },
     {
       "name": "미스토홀딩스",
       "code": "081660",
       "market": "KOSPI",
-      "ma20": 32187.5,
-      "env_lower": 25750.0
+      "ma20": 32150.0,
+      "env_lower": 25720.0
     },
     {
       "name": "씨젠",
       "code": "096530",
       "market": "KOSDAQ",
-      "ma20": 25945.0,
-      "env_lower": 20756.0
+      "ma20": 26175.0,
+      "env_lower": 20940.0
     },
     {
       "name": "한미약품",
       "code": "128940",
       "market": "KOSPI",
-      "ma20": 469975.0,
-      "env_lower": 375980.0
+      "ma20": 468500.0,
+      "env_lower": 374800.0
     },
     {
       "name": "삼성생명",
       "code": "032830",
       "market": "KOSPI",
-      "ma20": 260875.0,
-      "env_lower": 208700.0
+      "ma20": 265325.0,
+      "env_lower": 212260.0
     },
     {
       "name": "한화생명",
       "code": "088350",
       "market": "KOSPI",
-      "ma20": 3769.25,
-      "env_lower": 3015.4
+      "ma20": 3815.25,
+      "env_lower": 3052.2
     },
     {
       "name": "한전기술",
       "code": "052690",
       "market": "KOSPI",
-      "ma20": 73215.0,
-      "env_lower": 58572.0
+      "ma20": 75210.0,
+      "env_lower": 60168.0
     },
     {
       "name": "SK",
       "code": "034730",
       "market": "KOSPI",
-      "ma20": 541950.0,
-      "env_lower": 433560.0
+      "ma20": 549700.0,
+      "env_lower": 439760.0
     },
     {
       "name": "키움증권",
       "code": "039490",
       "market": "KOSPI",
-      "ma20": 229110.0,
-      "env_lower": 183288.0
+      "ma20": 234325.0,
+      "env_lower": 187460.0
     },
     {
       "name": "영원무역",
       "code": "111770",
       "market": "KOSPI",
-      "ma20": 69790.0,
-      "env_lower": 55832.0
+      "ma20": 69825.0,
+      "env_lower": 55860.0
     },
     {
       "name": "HD현대마린엔진",
       "code": "071970",
       "market": "KOSPI",
-      "ma20": 37722.5,
-      "env_lower": 30178.0
+      "ma20": 38510.0,
+      "env_lower": 30808.0
     },
     {
       "name": "NAVER",
       "code": "035420",
       "market": "KOSPI",
-      "ma20": 159875.0,
-      "env_lower": 127900.0
+      "ma20": 159745.0,
+      "env_lower": 127796.0
     },
     {
       "name": "KB금융",
       "code": "105560",
       "market": "KOSPI",
-      "ma20": 145835.0,
-      "env_lower": 116668.0
+      "ma20": 145030.0,
+      "env_lower": 116024.0
     },
     {
       "name": "일진전기",
       "code": "103590",
       "market": "KOSPI",
-      "ma20": 60340.0,
-      "env_lower": 48272.0
+      "ma20": 61315.0,
+      "env_lower": 49052.0
     },
     {
       "name": "풍산",
       "code": "103140",
       "market": "KOSPI",
-      "ma20": 51482.5,
-      "env_lower": 41186.0
+      "ma20": 52387.5,
+      "env_lower": 41910.0
     },
     {
       "name": "LG이노텍",
       "code": "011070",
       "market": "KOSPI",
-      "ma20": 309425.0,
-      "env_lower": 247540.0
+      "ma20": 315950.0,
+      "env_lower": 252760.0
     },
     {
       "name": "고영",
       "code": "098460",
       "market": "KOSDAQ",
-      "ma20": 24597.5,
-      "env_lower": 19678.0
+      "ma20": 24895.0,
+      "env_lower": 19916.0
     },
     {
       "name": "테스",
       "code": "095610",
       "market": "KOSDAQ",
-      "ma20": 90240.0,
-      "env_lower": 72192.0
+      "ma20": 92605.0,
+      "env_lower": 74084.0
     },
     {
       "name": "LG유플러스",
       "code": "032640",
       "market": "KOSPI",
-      "ma20": 15022.0,
-      "env_lower": 12017.6
+      "ma20": 14990.0,
+      "env_lower": 11992.0
     },
     {
       "name": "아시아나항공",
       "code": "020560",
       "market": "KOSPI",
-      "ma20": 8435.0,
-      "env_lower": 6748.0
+      "ma20": 8448.5,
+      "env_lower": 6758.8
     },
     {
       "name": "한전KPS",
       "code": "051600",
       "market": "KOSPI",
-      "ma20": 35435.0,
-      "env_lower": 28348.0
+      "ma20": 35800.0,
+      "env_lower": 28640.0
     },
     {
       "name": "ISC",
       "code": "095340",
       "market": "KOSDAQ",
-      "ma20": 121570.0,
-      "env_lower": 97256.0
+      "ma20": 120845.0,
+      "env_lower": 96676.0
     },
     {
       "name": "CJ제일제당",
       "code": "097950",
       "market": "KOSPI",
-      "ma20": 187145.0,
-      "env_lower": 149716.0
+      "ma20": 187160.0,
+      "env_lower": 149728.0
     },
     {
       "name": "팬오션",
       "code": "028670",
       "market": "KOSPI",
-      "ma20": 5224.0,
-      "env_lower": 4179.2
+      "ma20": 5271.75,
+      "env_lower": 4217.4
     },
     {
       "name": "SK이노베이션",
       "code": "096770",
       "market": "KOSPI",
-      "ma20": 95060.0,
-      "env_lower": 76048.0
+      "ma20": 95250.0,
+      "env_lower": 76200.0
     },
     {
       "name": "에코프로",
       "code": "086520",
       "market": "KOSDAQ",
-      "ma20": 71835.0,
-      "env_lower": 57468.0
+      "ma20": 72120.0,
+      "env_lower": 57696.0
     },
     {
       "name": "삼성카드",
       "code": "029780",
       "market": "KOSPI",
-      "ma20": 42257.5,
-      "env_lower": 33806.0
-    },
-    {
-      "name": "오스코텍",
-      "code": "039200",
-      "market": "KOSDAQ",
-      "ma20": 32365.0,
-      "env_lower": 25892.0
+      "ma20": 42650.0,
+      "env_lower": 34120.0
     },
     {
       "name": "아모레퍼시픽",
       "code": "090430",
       "market": "KOSPI",
-      "ma20": 141410.0,
-      "env_lower": 113128.0
+      "ma20": 140670.0,
+      "env_lower": 112536.0
     },
     {
       "name": "맥쿼리인프라",
       "code": "088980",
       "market": "KOSPI",
-      "ma20": 9602.5,
-      "env_lower": 7682.0
+      "ma20": 9608.0,
+      "env_lower": 7686.4
     },
     {
       "name": "롯데쇼핑",
       "code": "023530",
       "market": "KOSPI",
-      "ma20": 77795.0,
-      "env_lower": 62236.0
+      "ma20": 77375.0,
+      "env_lower": 61900.0
     },
     {
       "name": "셀트리온제약",
       "code": "068760",
       "market": "KOSDAQ",
-      "ma20": 41337.5,
-      "env_lower": 33070.0
+      "ma20": 41382.5,
+      "env_lower": 33106.0
     },
     {
       "name": "유진테크",
       "code": "084370",
       "market": "KOSDAQ",
-      "ma20": 77160.0,
-      "env_lower": 61728.0
+      "ma20": 77090.0,
+      "env_lower": 61672.0
     },
     {
       "name": "현대글로비스",
       "code": "086280",
       "market": "KOSPI",
-      "ma20": 211855.0,
-      "env_lower": 169484.0
+      "ma20": 214130.0,
+      "env_lower": 171304.0
     },
     {
       "name": "하나금융지주",
       "code": "086790",
       "market": "KOSPI",
-      "ma20": 117875.0,
-      "env_lower": 94300.0
+      "ma20": 116890.0,
+      "env_lower": 93512.0
     },
     {
       "name": "비에이치아이",
       "code": "083650",
       "market": "KOSDAQ",
-      "ma20": 37652.5,
-      "env_lower": 30122.0
+      "ma20": 38890.0,
+      "env_lower": 31112.0
     },
     {
       "name": "하나마이크론",
       "code": "067310",
       "market": "KOSDAQ",
-      "ma20": 23330.0,
-      "env_lower": 18664.0
+      "ma20": 23470.0,
+      "env_lower": 18776.0
     },
     {
       "name": "한미반도체",
       "code": "042700",
       "market": "KOSPI",
-      "ma20": 168265.0,
-      "env_lower": 134612.0
+      "ma20": 169570.0,
+      "env_lower": 135656.0
     },
     {
       "name": "금호타이어",
       "code": "073240",
       "market": "KOSPI",
-      "ma20": 5068.25,
-      "env_lower": 4054.6
+      "ma20": 5083.75,
+      "env_lower": 4067.0
     },
     {
       "name": "제주반도체",
       "code": "080220",
       "market": "KOSDAQ",
-      "ma20": 52922.5,
-      "env_lower": 42338.0
+      "ma20": 52987.5,
+      "env_lower": 42390.0
     },
     {
       "name": "대주전자재료",
       "code": "078600",
       "market": "KOSDAQ",
-      "ma20": 101490.0,
-      "env_lower": 81192.0
+      "ma20": 103575.0,
+      "env_lower": 82860.0
     },
     {
       "name": "GS",
       "code": "078930",
       "market": "KOSPI",
-      "ma20": 77745.0,
-      "env_lower": 62196.0
+      "ma20": 78015.0,
+      "env_lower": 62412.0
     },
     {
       "name": "LG디스플레이",
       "code": "034220",
       "market": "KOSPI",
-      "ma20": 6901.0,
-      "env_lower": 5520.8
+      "ma20": 6926.5,
+      "env_lower": 5541.2
     },
     {
       "name": "기업은행",
       "code": "024110",
       "market": "KOSPI",
-      "ma20": 18667.5,
-      "env_lower": 14934.0
+      "ma20": 18626.5,
+      "env_lower": 14901.2
     },
     {
       "name": "이수페타시스",
       "code": "007660",
       "market": "KOSPI",
-      "ma20": 75850.0,
-      "env_lower": 60680.0
+      "ma20": 76405.0,
+      "env_lower": 61124.0
     },
     {
       "name": "강원랜드",
       "code": "035250",
       "market": "KOSPI",
-      "ma20": 13682.0,
-      "env_lower": 10945.6
+      "ma20": 13621.0,
+      "env_lower": 10896.8
     },
     {
       "name": "티씨케이",
       "code": "064760",
       "market": "KOSDAQ",
-      "ma20": 175370.0,
-      "env_lower": 140296.0
+      "ma20": 176475.0,
+      "env_lower": 141180.0
     },
     {
       "name": "한국금융지주",
       "code": "071050",
       "market": "KOSPI",
-      "ma20": 145780.0,
-      "env_lower": 116624.0
+      "ma20": 147790.0,
+      "env_lower": 118232.0
     },
     {
       "name": "엔씨소프트",
       "code": "036570",
       "market": "KOSPI",
-      "ma20": 184515.0,
-      "env_lower": 147612.0
+      "ma20": 185045.0,
+      "env_lower": 148036.0
     },
     {
       "name": "현대백화점",
       "code": "069960",
       "market": "KOSPI",
-      "ma20": 83040.0,
-      "env_lower": 66432.0
+      "ma20": 81945.0,
+      "env_lower": 65556.0
     },
     {
       "name": "에스피지",
       "code": "058610",
       "market": "KOSDAQ",
-      "ma20": 101250.0,
-      "env_lower": 81000.0
+      "ma20": 102650.0,
+      "env_lower": 82120.0
     },
     {
       "name": "LG전자",
       "code": "066570",
       "market": "KOSPI",
-      "ma20": 151660.0,
-      "env_lower": 121328.0
+      "ma20": 154465.0,
+      "env_lower": 123572.0
     },
     {
       "name": "LS마린솔루션",
       "code": "060370",
       "market": "KOSDAQ",
-      "ma20": 24085.0,
-      "env_lower": 19268.0
+      "ma20": 24180.0,
+      "env_lower": 19344.0
     },
     {
       "name": "리노공업",
       "code": "058470",
       "market": "KOSDAQ",
-      "ma20": 52415.0,
-      "env_lower": 41932.0
+      "ma20": 53002.5,
+      "env_lower": 42402.0
     },
     {
       "name": "성호전자",
       "code": "043260",
       "market": "KOSDAQ",
-      "ma20": 21146.5,
-      "env_lower": 16917.2
+      "ma20": 20647.0,
+      "env_lower": 16517.6
     },
     {
       "name": "안랩",
       "code": "053800",
       "market": "KOSDAQ",
-      "ma20": 212825.0,
-      "env_lower": 170260.0
+      "ma20": 233380.0,
+      "env_lower": 186704.0
     },
     {
       "name": "신한지주",
       "code": "055550",
       "market": "KOSPI",
-      "ma20": 86055.0,
-      "env_lower": 68844.0
+      "ma20": 85960.0,
+      "env_lower": 68768.0
     },
     {
       "name": "JYP Ent.",
       "code": "035900",
       "market": "KOSDAQ",
-      "ma20": 47940.0,
-      "env_lower": 38352.0
+      "ma20": 47997.5,
+      "env_lower": 38398.0
     },
     {
       "name": "코웨이",
       "code": "021240",
       "market": "KOSPI",
-      "ma20": 100710.0,
-      "env_lower": 80568.0
+      "ma20": 100150.0,
+      "env_lower": 80120.0
     },
     {
       "name": "SFA반도체",
       "code": "036540",
       "market": "KOSDAQ",
-      "ma20": 8740.5,
-      "env_lower": 6992.4
+      "ma20": 8775.0,
+      "env_lower": 7020.0
     },
     {
       "name": "LG생활건강",
       "code": "051900",
       "market": "KOSPI",
-      "ma20": 247775.0,
-      "env_lower": 198220.0
+      "ma20": 245950.0,
+      "env_lower": 196760.0
     },
     {
       "name": "LG화학",
       "code": "051910",
       "market": "KOSPI",
-      "ma20": 239750.0,
-      "env_lower": 191800.0
+      "ma20": 245150.0,
+      "env_lower": 196120.0
     },
     {
       "name": "대우건설",
       "code": "047040",
       "market": "KOSPI",
-      "ma20": 11295.0,
-      "env_lower": 9036.0
+      "ma20": 11426.5,
+      "env_lower": 9141.2
     },
     {
       "name": "포스코인터내셔널",
       "code": "047050",
       "market": "KOSPI",
-      "ma20": 50740.0,
-      "env_lower": 40592.0
+      "ma20": 51330.0,
+      "env_lower": 41064.0
     },
     {
       "name": "한화오션",
       "code": "042660",
       "market": "KOSPI",
-      "ma20": 49062.5,
-      "env_lower": 39250.0
+      "ma20": 50025.0,
+      "env_lower": 40020.0
     },
     {
       "name": "두산에너빌리티",
       "code": "034020",
       "market": "KOSPI",
-      "ma20": 47922.5,
-      "env_lower": 38338.0
+      "ma20": 49215.0,
+      "env_lower": 39372.0
     },
     {
       "name": "삼천당제약",
       "code": "000250",
       "market": "KOSDAQ",
-      "ma20": 187810.0,
-      "env_lower": 150248.0
+      "ma20": 191950.0,
+      "env_lower": 153560.0
     },
     {
       "name": "이오테크닉스",
       "code": "039030",
       "market": "KOSDAQ",
-      "ma20": 304450.0,
-      "env_lower": 243560.0
+      "ma20": 304775.0,
+      "env_lower": 243820.0
     },
     {
       "name": "우리기술",
       "code": "032820",
       "market": "KOSDAQ",
-      "ma20": 8610.5,
-      "env_lower": 6888.4
+      "ma20": 8588.0,
+      "env_lower": 6870.4
     },
     {
       "name": "에스엠",
       "code": "041510",
       "market": "KOSDAQ",
-      "ma20": 93205.0,
-      "env_lower": 74564.0
+      "ma20": 92665.0,
+      "env_lower": 74132.0
     },
     {
       "name": "주성엔지니어링",
       "code": "036930",
       "market": "KOSDAQ",
-      "ma20": 151890.0,
-      "env_lower": 121512.0
+      "ma20": 152050.0,
+      "env_lower": 121640.0
     },
     {
       "name": "동진쎄미켐",
       "code": "005290",
       "market": "KOSDAQ",
-      "ma20": 35020.0,
-      "env_lower": 28016.0
+      "ma20": 35142.5,
+      "env_lower": 28114.0
     },
     {
       "name": "한국가스공사",
       "code": "036460",
       "market": "KOSPI",
-      "ma20": 36017.5,
-      "env_lower": 28814.0
+      "ma20": 36125.0,
+      "env_lower": 28900.0
     },
     {
       "name": "케이티앤지",
       "code": "033780",
       "market": "KOSPI",
-      "ma20": 169660.0,
-      "env_lower": 135728.0
+      "ma20": 167375.0,
+      "env_lower": 133900.0
     },
     {
       "name": "HD한국조선해양",
       "code": "009540",
       "market": "KOSPI",
-      "ma20": 245725.0,
-      "env_lower": 196580.0
+      "ma20": 250375.0,
+      "env_lower": 200300.0
     },
     {
       "name": "케이티",
       "code": "030200",
       "market": "KOSPI",
-      "ma20": 45325.0,
-      "env_lower": 36260.0
+      "ma20": 45472.5,
+      "env_lower": 36378.0
     },
     {
       "name": "제일기획",
       "code": "030000",
       "market": "KOSPI",
-      "ma20": 19370.5,
-      "env_lower": 15496.4
+      "ma20": 19387.5,
+      "env_lower": 15510.0
     },
     {
       "name": "SK가스",
       "code": "018670",
       "market": "KOSPI",
-      "ma20": 211900.0,
-      "env_lower": 169520.0
+      "ma20": 211175.0,
+      "env_lower": 168940.0
     },
     {
       "name": "다우기술",
       "code": "023590",
       "market": "KOSPI",
-      "ma20": 34047.5,
-      "env_lower": 27238.0
+      "ma20": 35157.5,
+      "env_lower": 28126.0
     },
     {
       "name": "SKC",
       "code": "011790",
       "market": "KOSPI",
-      "ma20": 69800.0,
-      "env_lower": 55840.0
+      "ma20": 69825.0,
+      "env_lower": 55860.0
     },
     {
       "name": "피에스케이홀딩스",
       "code": "031980",
       "market": "KOSDAQ",
-      "ma20": 135615.0,
-      "env_lower": 108492.0
+      "ma20": 138625.0,
+      "env_lower": 110900.0
     },
     {
       "name": "SK하이닉스",
       "code": "000660",
       "market": "KOSPI",
-      "ma20": 1205650.0,
-      "env_lower": 964520.0
+      "ma20": 1214700.0,
+      "env_lower": 971760.0
     },
     {
       "name": "삼성E&A",
       "code": "028050",
       "market": "KOSPI",
-      "ma20": 64640.0,
-      "env_lower": 51712.0
+      "ma20": 65865.0,
+      "env_lower": 52692.0
     },
     {
       "name": "HDC",
       "code": "012630",
       "market": "KOSPI",
-      "ma20": 21476.0,
-      "env_lower": 17180.8
+      "ma20": 21861.5,
+      "env_lower": 17489.2
     },
     {
       "name": "원익홀딩스",
       "code": "030530",
       "market": "KOSDAQ",
-      "ma20": 30450.0,
-      "env_lower": 24360.0
+      "ma20": 30432.5,
+      "env_lower": 24346.0
     },
     {
       "name": "한온시스템",
       "code": "018880",
       "market": "KOSPI",
-      "ma20": 3464.0,
-      "env_lower": 2771.2
+      "ma20": 3532.75,
+      "env_lower": 2826.2
     },
     {
       "name": "HLB",
       "code": "028300",
       "market": "KOSDAQ",
-      "ma20": 28557.5,
-      "env_lower": 22846.0
+      "ma20": 28600.0,
+      "env_lower": 22880.0
     },
     {
       "name": "현대엘리베이터",
       "code": "017800",
       "market": "KOSPI",
-      "ma20": 67495.0,
-      "env_lower": 53996.0
+      "ma20": 68155.0,
+      "env_lower": 54524.0
     },
     {
       "name": "에스원",
       "code": "012750",
       "market": "KOSPI",
-      "ma20": 103890.0,
-      "env_lower": 83112.0
+      "ma20": 103525.0,
+      "env_lower": 82820.0
     },
     {
       "name": "HMM",
       "code": "011200",
       "market": "KOSPI",
-      "ma20": 23180.0,
-      "env_lower": 18544.0
+      "ma20": 23337.5,
+      "env_lower": 18670.0
     },
     {
       "name": "대한광통신",
       "code": "010170",
       "market": "KOSDAQ",
-      "ma20": 14804.5,
-      "env_lower": 11843.6
+      "ma20": 14789.0,
+      "env_lower": 11831.2
     },
     {
       "name": "오뚜기",
       "code": "007310",
       "market": "KOSPI",
-      "ma20": 299450.0,
-      "env_lower": 239560.0
+      "ma20": 302375.0,
+      "env_lower": 241900.0
     },
     {
       "name": "엘에스일렉트릭",
       "code": "010120",
       "market": "KOSPI",
-      "ma20": 143980.0,
-      "env_lower": 115184.0
+      "ma20": 147670.0,
+      "env_lower": 118136.0
     },
     {
       "name": "삼성중공업",
       "code": "010140",
       "market": "KOSPI",
-      "ma20": 15465.0,
-      "env_lower": 12372.0
+      "ma20": 15618.0,
+      "env_lower": 12494.4
     },
     {
       "name": "네이처셀",
       "code": "007390",
       "market": "KOSDAQ",
-      "ma20": 20419.5,
-      "env_lower": 16335.6
+      "ma20": 20297.5,
+      "env_lower": 16238.0
     },
     {
       "name": "롯데케미칼",
       "code": "011170",
       "market": "KOSPI",
-      "ma20": 48200.0,
-      "env_lower": 38560.0
+      "ma20": 49387.5,
+      "env_lower": 39510.0
     },
     {
       "name": "세아베스틸지주",
       "code": "001430",
       "market": "KOSPI",
-      "ma20": 36465.0,
-      "env_lower": 29172.0
+      "ma20": 37122.5,
+      "env_lower": 29698.0
     },
     {
       "name": "호텔신라",
       "code": "008770",
       "market": "KOSPI",
-      "ma20": 36650.0,
-      "env_lower": 29320.0
+      "ma20": 36417.5,
+      "env_lower": 29134.0
     },
     {
       "name": "고려아연",
       "code": "010130",
       "market": "KOSPI",
-      "ma20": 907850.0,
-      "env_lower": 726280.0
+      "ma20": 934900.0,
+      "env_lower": 747920.0
     },
     {
       "name": "한올바이오파마",
       "code": "009420",
       "market": "KOSPI",
-      "ma20": 60785.0,
-      "env_lower": 48628.0
+      "ma20": 61165.0,
+      "env_lower": 48932.0
     },
     {
       "name": "SK텔레콤",
       "code": "017670",
       "market": "KOSPI",
-      "ma20": 70270.0,
-      "env_lower": 56216.0
+      "ma20": 70910.0,
+      "env_lower": 56728.0
     },
     {
       "name": "현대모비스",
       "code": "012330",
       "market": "KOSPI",
-      "ma20": 367175.0,
-      "env_lower": 293740.0
+      "ma20": 376450.0,
+      "env_lower": 301160.0
     },
     {
       "name": "현대해상",
       "code": "001450",
       "market": "KOSPI",
-      "ma20": 37560.0,
-      "env_lower": 30048.0
+      "ma20": 38732.5,
+      "env_lower": 30986.0
     },
     {
       "name": "현대지에프홀딩스",
       "code": "005440",
       "market": "KOSPI",
-      "ma20": 11500.0,
-      "env_lower": 9200.0
+      "ma20": 11610.0,
+      "env_lower": 9288.0
     },
     {
       "name": "한국전력공사",
       "code": "015760",
       "market": "KOSPI",
-      "ma20": 26587.5,
-      "env_lower": 21270.0
+      "ma20": 26722.5,
+      "env_lower": 21378.0
     },
     {
       "name": "녹십자",
       "code": "006280",
       "market": "KOSPI",
-      "ma20": 124940.0,
-      "env_lower": 99952.0
+      "ma20": 124665.0,
+      "env_lower": 99732.0
     },
     {
       "name": "한솔케미칼",
       "code": "014680",
       "market": "KOSPI",
-      "ma20": 191365.0,
-      "env_lower": 153092.0
+      "ma20": 191845.0,
+      "env_lower": 153476.0
     },
     {
       "name": "동원산업",
       "code": "006040",
       "market": "KOSPI",
-      "ma20": 33627.5,
-      "env_lower": 26902.0
+      "ma20": 34415.0,
+      "env_lower": 27532.0
     },
     {
       "name": "에스엘",
       "code": "005850",
       "market": "KOSPI",
-      "ma20": 44640.0,
-      "env_lower": 35712.0
+      "ma20": 46067.5,
+      "env_lower": 36854.0
     },
     {
       "name": "영원무역홀딩스",
       "code": "009970",
       "market": "KOSPI",
-      "ma20": 165080.0,
-      "env_lower": 132064.0
+      "ma20": 167340.0,
+      "env_lower": 133872.0
     },
     {
       "name": "DN오토모티브",
       "code": "007340",
       "market": "KOSPI",
-      "ma20": 41937.5,
-      "env_lower": 33550.0
+      "ma20": 43172.5,
+      "env_lower": 34538.0
     },
     {
       "name": "한미사이언스",
       "code": "008930",
       "market": "KOSPI",
-      "ma20": 57885.0,
-      "env_lower": 46308.0
+      "ma20": 58385.0,
+      "env_lower": 46708.0
     },
     {
       "name": "POSCO홀딩스",
       "code": "005490",
       "market": "KOSPI",
-      "ma20": 268675.0,
-      "env_lower": 214940.0
+      "ma20": 270925.0,
+      "env_lower": 216740.0
     },
     {
       "name": "삼성증권",
       "code": "016360",
       "market": "KOSPI",
-      "ma20": 77855.0,
-      "env_lower": 62284.0
+      "ma20": 78935.0,
+      "env_lower": 63148.0
     },
     {
       "name": "금호석유화학",
       "code": "011780",
       "market": "KOSPI",
-      "ma20": 97835.0,
-      "env_lower": 78268.0
+      "ma20": 99005.0,
+      "env_lower": 79204.0
     },
     {
       "name": "신영증권",
       "code": "001720",
       "market": "KOSPI",
-      "ma20": 129350.0,
-      "env_lower": 103480.0
+      "ma20": 130925.0,
+      "env_lower": 104740.0
     },
     {
       "name": "가온전선",
       "code": "000500",
       "market": "KOSPI",
-      "ma20": 241850.0,
-      "env_lower": 193480.0
+      "ma20": 243200.0,
+      "env_lower": 194560.0
     },
     {
       "name": "S-Oil",
       "code": "010950",
       "market": "KOSPI",
-      "ma20": 98335.0,
-      "env_lower": 78668.0
+      "ma20": 98285.0,
+      "env_lower": 78628.0
     },
     {
       "name": "한화에어로스페이스",
       "code": "012450",
       "market": "KOSPI",
-      "ma20": 681900.0,
-      "env_lower": 545520.0
+      "ma20": 692450.0,
+      "env_lower": 553960.0
     },
     {
       "name": "현대제철",
       "code": "004020",
       "market": "KOSPI",
-      "ma20": 28730.0,
-      "env_lower": 22984.0
+      "ma20": 29147.5,
+      "env_lower": 23318.0
     },
     {
       "name": "코리아써키트",
       "code": "007810",
       "market": "KOSPI",
-      "ma20": 76770.0,
-      "env_lower": 61416.0
+      "ma20": 75310.0,
+      "env_lower": 60248.0
     },
     {
       "name": "신세계",
       "code": "004170",
       "market": "KOSPI",
-      "ma20": 260725.0,
-      "env_lower": 208580.0
+      "ma20": 261775.0,
+      "env_lower": 209420.0
     },
     {
       "name": "OCI홀딩스",
       "code": "010060",
       "market": "KOSPI",
-      "ma20": 183800.0,
-      "env_lower": 147040.0
+      "ma20": 186010.0,
+      "env_lower": 148808.0
     },
     {
       "name": "현대건설",
       "code": "000720",
       "market": "KOSPI",
-      "ma20": 77115.0,
-      "env_lower": 61692.0
+      "ma20": 79105.0,
+      "env_lower": 63284.0
     },
     {
       "name": "GS건설",
       "code": "006360",
       "market": "KOSPI",
-      "ma20": 29572.5,
-      "env_lower": 23658.0
+      "ma20": 30155.0,
+      "env_lower": 24124.0
     },
     {
       "name": "삼성SDI",
       "code": "006400",
       "market": "KOSPI",
-      "ma20": 462275.0,
-      "env_lower": 369820.0
+      "ma20": 462625.0,
+      "env_lower": 370100.0
     },
     {
       "name": "삼성전기",
       "code": "009150",
       "market": "KOSPI",
-      "ma20": 928100.0,
-      "env_lower": 742480.0
+      "ma20": 941300.0,
+      "env_lower": 753040.0
     },
     {
       "name": "LS",
       "code": "006260",
       "market": "KOSPI",
-      "ma20": 207790.0,
-      "env_lower": 166232.0
+      "ma20": 214275.0,
+      "env_lower": 171420.0
+    },
+    {
+      "name": "SK네트웍스",
+      "code": "001740",
+      "market": "KOSPI",
+      "ma20": 5675.75,
+      "env_lower": 4540.6
     },
     {
       "name": "농심",
       "code": "004370",
       "market": "KOSPI",
-      "ma20": 349150.0,
-      "env_lower": 279320.0
+      "ma20": 349000.0,
+      "env_lower": 279200.0
     },
     {
       "name": "SK디스커버리",
       "code": "006120",
       "market": "KOSPI",
-      "ma20": 64630.0,
-      "env_lower": 51704.0
+      "ma20": 66020.0,
+      "env_lower": 52816.0
     },
     {
       "name": "한화",
       "code": "000880",
       "market": "KOSPI",
-      "ma20": 84300.0,
-      "env_lower": 67440.0
+      "ma20": 87280.0,
+      "env_lower": 69824.0
     },
     {
       "name": "LX인터내셔널",
       "code": "001120",
       "market": "KOSPI",
-      "ma20": 33740.0,
-      "env_lower": 26992.0
+      "ma20": 33867.5,
+      "env_lower": 27094.0
     },
     {
       "name": "DB하이텍",
       "code": "000990",
       "market": "KOSPI",
-      "ma20": 75635.0,
-      "env_lower": 60508.0
+      "ma20": 76395.0,
+      "env_lower": 61116.0
     },
     {
       "name": "NH투자증권",
       "code": "005940",
       "market": "KOSPI",
-      "ma20": 24090.0,
-      "env_lower": 19272.0
+      "ma20": 24360.0,
+      "env_lower": 19488.0
     },
     {
       "name": "미래에셋증권",
       "code": "006800",
       "market": "KOSPI",
-      "ma20": 24155.0,
-      "env_lower": 19324.0
+      "ma20": 24811.5,
+      "env_lower": 19849.2
     },
     {
       "name": "삼성화재해상보험",
       "code": "000810",
       "market": "KOSPI",
-      "ma20": 548950.0,
-      "env_lower": 439160.0
+      "ma20": 556800.0,
+      "env_lower": 445440.0
     },
     {
       "name": "삼양식품",
       "code": "003230",
       "market": "KOSPI",
-      "ma20": 1240400.0,
-      "env_lower": 992320.0
+      "ma20": 1225950.0,
+      "env_lower": 980760.0
     },
     {
       "name": "오리온홀딩스",
       "code": "001800",
       "market": "KOSPI",
-      "ma20": 23877.5,
-      "env_lower": 19102.0
+      "ma20": 24145.0,
+      "env_lower": 19316.0
     },
     {
       "name": "삼성전자",
       "code": "005930",
       "market": "KOSPI",
-      "ma20": 183145.0,
-      "env_lower": 146516.0
+      "ma20": 183170.0,
+      "env_lower": 146536.0
     },
     {
       "name": "현대자동차",
       "code": "005380",
       "market": "KOSPI",
-      "ma20": 274175.0,
-      "env_lower": 219340.0
+      "ma20": 278300.0,
+      "env_lower": 222640.0
     },
     {
       "name": "한화솔루션",
       "code": "009830",
       "market": "KOSPI",
-      "ma20": 22225.0,
-      "env_lower": 17780.0
+      "ma20": 22490.5,
+      "env_lower": 17992.4
     },
     {
       "name": "롯데지주",
       "code": "004990",
       "market": "KOSPI",
-      "ma20": 24482.5,
-      "env_lower": 19586.0
+      "ma20": 24980.0,
+      "env_lower": 19984.0
     },
     {
       "name": "기아",
       "code": "000270",
       "market": "KOSPI",
-      "ma20": 97845.0,
-      "env_lower": 78276.0
+      "ma20": 99065.0,
+      "env_lower": 79252.0
     },
     {
       "name": "효성",
       "code": "004800",
       "market": "KOSPI",
-      "ma20": 139830.0,
-      "env_lower": 111864.0
+      "ma20": 143130.0,
+      "env_lower": 114504.0
     },
     {
       "name": "CJ",
       "code": "001040",
       "market": "KOSPI",
-      "ma20": 129075.0,
-      "env_lower": 103260.0
+      "ma20": 129700.0,
+      "env_lower": 103760.0
     },
     {
       "name": "두산",
       "code": "000150",
       "market": "KOSPI",
-      "ma20": 623850.0,
-      "env_lower": 499080.0
+      "ma20": 632700.0,
+      "env_lower": 506160.0
     },
     {
       "name": "DB손해보험",
       "code": "005830",
       "market": "KOSPI",
-      "ma20": 164825.0,
-      "env_lower": 131860.0
+      "ma20": 165640.0,
+      "env_lower": 132512.0
     },
     {
       "name": "케이씨씨",
       "code": "002380",
       "market": "KOSPI",
-      "ma20": 406950.0,
-      "env_lower": 325560.0
+      "ma20": 418100.0,
+      "env_lower": 334480.0
     },
     {
       "name": "아모레퍼시픽홀딩스",
       "code": "002790",
       "market": "KOSPI",
-      "ma20": 28930.0,
-      "env_lower": 23144.0
+      "ma20": 28865.0,
+      "env_lower": 23092.0
     },
     {
       "name": "LG",
       "code": "003550",
       "market": "KOSPI",
-      "ma20": 99430.0,
-      "env_lower": 79544.0
+      "ma20": 100800.0,
+      "env_lower": 80640.0
     },
     {
       "name": "코리안리",
       "code": "003690",
       "market": "KOSPI",
-      "ma20": 12057.5,
-      "env_lower": 9646.0
+      "ma20": 12131.0,
+      "env_lower": 9704.8
     },
     {
       "name": "대한전선",
       "code": "001440",
       "market": "KOSPI",
-      "ma20": 20052.0,
-      "env_lower": 16041.6
+      "ma20": 20419.5,
+      "env_lower": 16335.6
     },
     {
       "name": "한국앤컴퍼니",
       "code": "000240",
       "market": "KOSPI",
-      "ma20": 20571.0,
-      "env_lower": 16456.8
+      "ma20": 21015.0,
+      "env_lower": 16812.0
     },
     {
       "name": "대한항공",
       "code": "003490",
       "market": "KOSPI",
-      "ma20": 30905.0,
-      "env_lower": 24724.0
+      "ma20": 30750.0,
+      "env_lower": 24600.0
     },
     {
       "name": "유한양행",
       "code": "000100",
       "market": "KOSPI",
-      "ma20": 78695.0,
-      "env_lower": 62956.0
+      "ma20": 78200.0,
+      "env_lower": 62560.0
     },
     {
       "name": "CJ대한통운",
       "code": "000120",
       "market": "KOSPI",
-      "ma20": 70920.0,
-      "env_lower": 56736.0
+      "ma20": 70785.0,
+      "env_lower": 56628.0
     }
   ]
 }
