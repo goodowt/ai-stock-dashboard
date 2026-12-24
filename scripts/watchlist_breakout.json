@@ -105,7 +105,7 @@
       "trigger_change_pct": 27.8816199376947,
       "trigger_turnover": 290938114820.0,
       "prior_3m_high": 7330.0,
-      "alerted_5d": false,
+      "alerted_5d": true,
       "alerted_10d": false
     }
   ],
