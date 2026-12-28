@@ -1,110 +1,110 @@
 {
-  "generated_at": "2026-12-25T00:42:50.805665+09:00",
+  "generated_at": "2026-12-29T03:37:36.793372+09:00",
   "sectors": {
     "IT 서비스": {
-      "per": 12.83,
+      "per": 12.92,
       "per_count": 139,
       "pbr": 1.02,
       "pbr_count": 236
     },
     "건설": {
-      "per": 7.44,
+      "per": 7.34,
       "per_count": 40,
       "pbr": 0.54,
       "pbr_count": 51
     },
     "금속": {
-      "per": 12.95,
+      "per": 13.31,
       "per_count": 69,
-      "pbr": 0.47,
+      "pbr": 0.46,
       "pbr_count": 120
     },
     "금융": {
-      "per": 10.86,
+      "per": 10.71,
       "per_count": 104,
-      "pbr": 0.72,
+      "pbr": 0.71,
       "pbr_count": 134
     },
     "기계·장비": {
-      "per": 15.38,
+      "per": 14.91,
       "per_count": 118,
       "pbr": 1.06,
       "pbr_count": 205
     },
     "기타제조": {
-      "per": 8.04,
+      "per": 8.45,
       "per_count": 4,
-      "pbr": 0.66,
+      "pbr": 0.71,
       "pbr_count": 12
     },
     "리츠": {
-      "per": 25.04,
+      "per": 25.09,
       "per_count": 12,
-      "pbr": 0.56,
+      "pbr": 0.57,
       "pbr_count": 17
     },
     "보험": {
-      "per": 7.24,
+      "per": 7.29,
       "per_count": 10,
-      "pbr": 0.65,
+      "pbr": 0.66,
       "pbr_count": 10
     },
     "부동산": {
-      "per": 9.0,
+      "per": 8.66,
       "per_count": 2,
-      "pbr": 0.6,
+      "pbr": 0.58,
       "pbr_count": 3
     },
     "비금속": {
-      "per": 14.92,
+      "per": 15.78,
       "per_count": 17,
-      "pbr": 0.42,
+      "pbr": 0.46,
       "pbr_count": 34
     },
     "섬유·의류": {
-      "per": 7.21,
+      "per": 7.09,
       "per_count": 28,
-      "pbr": 0.36,
+      "pbr": 0.37,
       "pbr_count": 47
     },
     "오락·문화": {
-      "per": 10.43,
+      "per": 10.61,
       "per_count": 31,
-      "pbr": 0.6,
+      "pbr": 0.58,
       "pbr_count": 65
     },
     "외국증권": {
-      "per": 14.89,
+      "per": 15.07,
       "per_count": 10,
       "pbr": 0.26,
       "pbr_count": 12
     },
     "운송·창고": {
-      "per": 6.81,
+      "per": 6.75,
       "per_count": 20,
-      "pbr": 0.49,
+      "pbr": 0.48,
       "pbr_count": 28
     },
     "운송장비·부품": {
-      "per": 7.2,
+      "per": 7.1,
       "per_count": 95,
       "pbr": 0.48,
       "pbr_count": 129
     },
     "유통": {
-      "per": 11.91,
+      "per": 12.07,
       "per_count": 92,
       "pbr": 0.54,
       "pbr_count": 152
     },
     "음식료·담배": {
-      "per": 8.43,
+      "per": 8.75,
       "per_count": 57,
-      "pbr": 0.48,
+      "pbr": 0.49,
       "pbr_count": 84
     },
     "의료·정밀기기": {
-      "per": 19.7,
+      "per": 19.9,
       "per_count": 57,
       "pbr": 1.05,
       "pbr_count": 100
@@ -116,63 +116,63 @@
       "pbr_count": 0
     },
     "일반서비스": {
-      "per": 12.15,
-      "per_count": 86,
+      "per": 12.19,
+      "per_count": 85,
       "pbr": 1.24,
-      "pbr_count": 160
+      "pbr_count": 159
     },
     "전기·가스": {
-      "per": 5.55,
+      "per": 5.47,
       "per_count": 9,
       "pbr": 0.33,
       "pbr_count": 10
     },
     "전기·전자": {
-      "per": 17.3,
+      "per": 16.97,
       "per_count": 207,
-      "pbr": 1.09,
+      "pbr": 1.06,
       "pbr_count": 358
     },
     "제약": {
-      "per": 15.53,
+      "per": 15.68,
       "per_count": 86,
-      "pbr": 1.01,
+      "pbr": 1.02,
       "pbr_count": 160
     },
     "제조": {
-      "per": 8.95,
+      "per": 8.74,
       "per_count": 3,
       "pbr": 0.36,
       "pbr_count": 8
     },
     "종이·목재": {
-      "per": 14.03,
+      "per": 14.26,
       "per_count": 11,
       "pbr": 0.25,
       "pbr_count": 27
     },
     "증권": {
-      "per": 8.17,
+      "per": 7.92,
       "per_count": 17,
       "pbr": 0.45,
       "pbr_count": 18
     },
     "출판·매체복제": {
-      "per": 9.01,
+      "per": 9.0,
       "per_count": 1,
-      "pbr": 0.58,
+      "pbr": 0.57,
       "pbr_count": 2
     },
     "통신": {
-      "per": 12.42,
+      "per": 12.39,
       "per_count": 11,
-      "pbr": 0.82,
+      "pbr": 0.81,
       "pbr_count": 13
     },
     "화학": {
-      "per": 12.71,
+      "per": 12.95,
       "per_count": 152,
-      "pbr": 0.65,
+      "pbr": 0.64,
       "pbr_count": 214
     }
   }
