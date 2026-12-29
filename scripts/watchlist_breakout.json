@@ -25,18 +25,6 @@
       "alerted_10d": false
     },
     {
-      "name": "윈스테크넷",
-      "code": "136540",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-12-17",
-      "trigger_close": 24300.0,
-      "trigger_change_pct": 29.807692307692307,
-      "trigger_turnover": 175499824500.0,
-      "prior_3m_high": 20950.0,
-      "alerted_5d": true,
-      "alerted_10d": false
-    },
-    {
       "name": "프로티나",
       "code": "468530",
       "market": "KOSDAQ",
@@ -70,18 +58,6 @@
       "trigger_turnover": 154708920300.0,
       "prior_3m_high": 10550.0,
       "alerted_5d": false,
-      "alerted_10d": false
-    },
-    {
-      "name": "한컴위드",
-      "code": "054920",
-      "market": "KOSDAQ",
-      "trigger_date": "2026-12-22",
-      "trigger_close": 8210.0,
-      "trigger_change_pct": 27.8816199376947,
-      "trigger_turnover": 290938114820.0,
-      "prior_3m_high": 7330.0,
-      "alerted_5d": true,
       "alerted_10d": false
     },
     {
